@@ -1,0 +1,78 @@
+:root {
+  /* Palette: 3B Warm Butter Sun on Airy Sky Blue */
+  --bg-app: #EFF6FB;
+  --bg-surface: #FFFFFF;
+  --bg-muted: #E7EFF5;
+  --bg-subtle: #F4F9FD;
+
+  --border: #D9E6F0;
+  --border-muted: #D1DFEA;
+  --border-strong: #B9CDE0;
+
+  --ink: #101C28;
+  --ink-muted: #546678;
+  --ink-soft: #728496;
+
+  --accent: #FFE156;
+  --accent-hover: #F7D63B;
+  --accent-border: #ECCB3A;
+
+  --mint-bg: #C8FCE3;
+  --mint-ink: #0D4A31;
+
+  --danger-bg: #FEECEC;
+  --danger-ink: #991B1B;
+  --danger-border: #F8C9C9;
+
+  --warn-bg: #FFF7DB;
+  --warn-ink: #6B4F00;
+  --warn-border: #F2DF99;
+
+  --chip-active-bg: #101C28;
+  --chip-active-ink: #FFFFFF;
+
+  /* 6 flat pastel category pills (no dots) */
+  --cat-boards-bg: #EFEFFF;
+  --cat-boards-ink: #3B3E8C;
+
+  --cat-walk-bg: #E5F2FF;
+  --cat-walk-ink: #1E4E79;
+
+  --cat-sport-bg: #E5F7EE;
+  --cat-sport-ink: #17593B;
+
+  --cat-cinema-bg: #F5ECFF;
+  --cat-cinema-ink: #5B328A;
+
+  --cat-party-bg: #FFEBE5;
+  --cat-party-ink: #8C331D;
+
+  --cat-other-bg: #EAEFF4;
+  --cat-other-ink: #445566;
+
+  --cat-muted-bg: #DCE7F0;
+  --cat-muted-ink: #475A6B;
+
+  /* Typography */
+  --font-sans: 'Geologica', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Radii */
+  --radius-pill: 999px;
+  --radius-card: 20px;
+  --radius-input: 14px;
+  --radius-sheet: 24px;
+
+  /* Shadows (minimal, elevated layers only) */
+  --shadow-card-hover: 0 10px 24px rgba(16, 28, 40, 0.06);
+  --shadow-fab: 0 8px 22px rgba(16, 28, 40, 0.16);
+  --shadow-bar: 0 -4px 18px rgba(16, 28, 40, 0.06);
+  --shadow-sheet: 0 16px 40px rgba(16, 28, 40, 0.16);
+  --shadow-toast: 0 10px 24px rgba(16, 28, 40, 0.18);
+
+  /* Layout */
+  --container-max: 1160px;
+  --mobile-max: 520px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}

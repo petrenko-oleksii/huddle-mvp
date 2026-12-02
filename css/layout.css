@@ -1,0 +1,327 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-main {
+  width: 100%;
+  max-width: var(--mobile-max);
+  margin: 0 auto;
+  padding: 14px 16px 96px;
+  flex: 1;
+}
+
+.page-main.has-sticky-bar {
+  padding-bottom: 120px;
+}
+
+/* Subheader row in Feed (W1) */
+.feed-subheader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.feed-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+
+.desktop-sidebar {
+  display: none;
+}
+
+.desktop-only {
+  display: none !important;
+}
+
+/* Detail view (W4 / W6) */
+.detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+.detail-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.detail-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.detail-section {
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.detail-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.desktop-action-box {
+  display: none;
+}
+
+/* Form view (W7) */
+.form-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-desktop-footer {
+  display: none;
+}
+
+/* Profile view (W8) */
+.profile-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.profile-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.profile-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.profile-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.profile-name-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.profile-main {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.profile-utility-row {
+  display: flex;
+  justify-content: center;
+  padding-top: 8px;
+}
+
+/* Participant list inside modal */
+.participant-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px;
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.participant-check-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.participant-check-row input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--ink);
+}
+
+/* Desktop Breakpoint (>= 960px) */
+@media (min-width: 960px) {
+  .topbar-inner {
+    padding: 14px 24px;
+  }
+
+  .page-main {
+    max-width: var(--container-max);
+    padding: 24px 24px 48px;
+  }
+
+  .page-main.has-sticky-bar {
+    padding-bottom: 48px;
+  }
+
+  .mobile-only {
+    display: none !important;
+  }
+
+  .desktop-only {
+    display: inline-flex !important;
+  }
+
+  .fab {
+    display: none;
+  }
+
+  /* W1 Desktop: Left Filter Sidebar + 2-column Feed Grid */
+  .feed-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 24px;
+    align-items: start;
+  }
+
+  .desktop-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    padding: 20px;
+    position: sticky;
+    top: 82px;
+  }
+
+  .feed-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  /* W4 / W6 Desktop: 2-column Details + Discussion */
+  .detail-layout {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: 24px;
+    align-items: start;
+  }
+
+  .detail-card {
+    padding: 26px;
+  }
+
+  .discussion-panel {
+    padding: 24px;
+    position: sticky;
+    top: 82px;
+  }
+
+  .sticky-bar {
+    display: none;
+  }
+
+  .desktop-action-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+
+  /* W7 Desktop: Centered Form */
+  .form-container {
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  .form-card {
+    padding: 28px;
+  }
+
+  .form-desktop-footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-top: 8px;
+  }
+
+  /* W8 Desktop: Left Profile + Right Activity Tabs */
+  .profile-layout {
+    grid-template-columns: 320px 1fr;
+    gap: 24px;
+    align-items: start;
+  }
+
+  .profile-sidebar-col {
+    position: sticky;
+    top: 82px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .profile-utility-row {
+    justify-content: flex-start;
+  }
+
+  /* Sheets become centered dialogs on Desktop */
+  .modal-backdrop {
+    align-items: center;
+    padding: 24px;
+  }
+
+  .sheet {
+    max-width: 460px;
+    border-radius: var(--radius-sheet);
+    border: 1px solid var(--border);
+  }
+
+  .sheet-handle {
+    display: none;
+  }
+
+  .sheet-header {
+    cursor: default;
+  }
+
+  .sheet-footer {
+    padding: 14px 18px;
+  }
+
+  .toast {
+    bottom: 28px;
+  }
+}
